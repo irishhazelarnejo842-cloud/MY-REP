@@ -1,0 +1,6 @@
+{
+  "name": "CLC ATTENDANCE CAMERA",
+  "description": "Offline-first employee attendance camera with live Philippine Standard Time, photo timestamp stamping, and local attendance reporting for CLC Marketing Ventures Corp.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
